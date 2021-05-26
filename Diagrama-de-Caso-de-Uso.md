@@ -45,6 +45,6 @@ Este caso de uso tem por objetivo permitir a consulta, inserção, alteração o
 
 ![](https://github.com/ferauche/fehidro/raw/master/imagesFehidro/Use%20Case.v4.png?raw=true)
 
-_Caso de uso: formato oval na horizontal e que representam os diferentes usos que um usuário pode ter._
-_Atores: bonecos palito, representando qualquer elemento que possa vir a interagir com o sistema._
-_Associações: uma linha entre atores e casos de uso. _
+_Caso de uso: formato oval na horizontal e que representam os diferentes usos que um usuário pode ter.
+Atores: bonecos palito, representando qualquer elemento que possa vir a interagir com o sistema.
+Associações: uma linha entre atores e casos de uso. _
