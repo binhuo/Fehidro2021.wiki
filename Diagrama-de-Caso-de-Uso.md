@@ -6,6 +6,15 @@ Este caso de uso tem por objetivo permitir a consulta, inserção, alteração o
 
 ***
 
+### Diagrama:
+
+![](https://github.com/ferauche/fehidro/raw/master/imagesFehidro/Use%20Case.v4.png?raw=true)
+
+Caso de uso: formato oval na horizontal e que representam os diferentes usos que um usuário pode ter.
+Atores: bonecos palito, representando qualquer elemento que possa vir a interagir com o sistema.
+Associações: uma linha entre atores e casos de uso.
+
+
 ### Cenário principal:	
 
 * Cadastrar Proposta
@@ -15,18 +24,18 @@ Este caso de uso tem por objetivo permitir a consulta, inserção, alteração o
 * Cadastrar SubPDC
 * Consultar PDC
 * Alterar PDC
-* Altetrar SubPDC
+* Alterar SubPDC
 * Consultar SubPDC
 * Cadastrar Critérios de Avaliação
 * Alterar Critérios de Avaliação
 * Consultar Critério de Avaliação
-* Inativar Usuario
-* Consultar Usuario
+* Inativar Usuário
+* Consultar Usuário
 * Alterar Instituição
 * Cadastrar CTPG
 * Consultar Instituição
-* Cadastro Funcionario Secretaria Executiva
-* Consultar Funcionario Secretaria Executiva 
+* Cadastro Funcionário Secretaria Executiva
+* Consultar Funcionário Secretaria Executiva 
 * Alterar Permissão Secretaria Executiva
 * Analisar Proposta
 * Alterar dados CTPG
@@ -34,17 +43,9 @@ Este caso de uso tem por objetivo permitir a consulta, inserção, alteração o
 
 ### **Ator(es):**
 
-* UC - Secretaria Executiva
 * Administrador
-* UC - Avalidor CT-PG
+* UC - Secretaria Executiva
+* UC - Avaliador CT-PG
 * UC - Titular
 * UC - Suplente
 * UC - Externo
-
-### Diagrama:
-
-![](https://github.com/ferauche/fehidro/raw/master/imagesFehidro/Use%20Case.v4.png?raw=true)
-
-Caso de uso: formato oval na horizontal e que representam os diferentes usos que um usuário pode ter.
-Atores: bonecos palito, representando qualquer elemento que possa vir a interagir com o sistema.
-Associações: uma linha entre atores e casos de uso.
